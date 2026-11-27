@@ -185,14 +185,6 @@
           "preview": ["https://raw.githubusercontent.com/movielegend/KhoApp/main/Apps/AirScreen/anh.png"]
         },
         {
-          "name": "ML Launcher",
-          "versionName": "1.0.0",
-          "type": "Tiện ích",
-          "logo": "https://github.com/movielegend/KhoApp/releases/download/khoapp1/logoML.png",
-          "linkDownload": "https://github.com/movielegend/KhoApp/releases/download/khoapp1/OSTVLauncher.apk",
-          "preview": ["https://github.com/movielegend/KhoApp/releases/download/khoapp1/logoML.png"]
-        },
-        {
           "name": "Miracast",
           "versionName": "1.3.2",
           "type": "Tiện ích",
@@ -293,13 +285,45 @@
           "linkDownload": "https://github.com/movielegend/KhoApp/releases/download/khoapp1/tiktoklife.apk",
           "preview": ["https://github.com/movielegend/KhoApp/releases/download/khoapp1/logotiktoklife.jpg"]
         },
-         {
+        {
           "name": "X Plore",
           "versionName": "mới nhất",
           "type": "giải trí",
           "logo": "https://github.com/movielegend/KhoApp/releases/download/khoapp1/logoxplore.jpg",
           "linkDownload": "https://github.com/movielegend/KhoApp/releases/download/khoapp1/xplore.apk",
           "preview": ["https://github.com/movielegend/KhoApp/releases/download/khoapp1/logoxplore.jpg"]
+        },
+        {
+          "name": "ML Launcher A7",
+          "versionName": "1.0.0",
+          "type": "Tiện ích",
+          "logo": "https://github.com/movielegend/KhoApp/releases/download/khoapp1/logoML.png",
+          "linkDownload": "https://github.com/movielegend/KhoApp/releases/download/khoapp1/aerial-tv-A7.apk",
+          "preview": ["https://github.com/movielegend/KhoApp/releases/download/khoapp1/logoML.png"]
+        },
+        {
+          "name": "ML Launcher H8",
+          "versionName": "1.0.0",
+          "type": "Tiện ích",
+          "logo": "https://github.com/movielegend/KhoApp/releases/download/khoapp1/logoML.png",
+          "linkDownload": "https://github.com/movielegend/KhoApp/releases/download/khoapp1/aerial-tv-H8.apk",
+          "preview": ["https://github.com/movielegend/KhoApp/releases/download/khoapp1/logoML.png"]
+        },
+         {
+          "name": "ML Launcher M3 K9",
+          "versionName": "1.0.0",
+          "type": "Tiện ích",
+          "logo": "https://github.com/movielegend/KhoApp/releases/download/khoapp1/logoML.png",
+          "linkDownload": "https://github.com/movielegend/KhoApp/releases/download/khoapp1/aerial-tv-m3-k9.apk",
+          "preview": ["https://github.com/movielegend/KhoApp/releases/download/khoapp1/logoML.png"]
+        },
+          {
+          "name": "ML Launcher S7 A9",
+          "versionName": "1.0.0",
+          "type": "Tiện ích",
+          "logo": "https://github.com/movielegend/KhoApp/releases/download/khoapp1/logoML.png",
+          "linkDownload": "https://github.com/movielegend/KhoApp/releases/download/khoapp1/aerial-tv-S7-A9.apk",
+          "preview": ["https://github.com/movielegend/KhoApp/releases/download/khoapp1/logoML.png"]
         },
         {
           "name": "GBoadr",
